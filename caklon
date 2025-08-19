@@ -148,14 +148,7 @@ AutoBlockTab:CreateParagraph({
 
 local facingCheckEnabled = true
 
-AutoBlockTab:CreateToggle({
-    Name = "Enable Facing Check",
-    CurrentValue = true,
-    Flag = "FacingCheckToggle",
-    Callback = function(Value)
-        facingCheckEnabled = Value
-    end
-})
+
 
 AutoBlockTab:CreateDropdown({
 Name = "Facing Check",
@@ -174,18 +167,6 @@ Callback = function(Text)
 detectionRange = tonumber(Text) or detectionRange
 end
 })
-
-
-local blockTPEnabled = false
-
-AutoBlockTab:CreateToggle({
-    Name = "Block TP",
-    CurrentValue = false,
-    Callback = function(Value)
-        blockTPEnabled = Value
-    end
-})
-
 
 PredictiveTab:CreateToggle({
     Name = "Predictive Auto Block",
